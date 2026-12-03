@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proton Coffee — Кофе без ожидания</title>
+    <link rel="icon" href="/images/favicon.png" type="image/png">
+    <!-- Подключаем шрифт Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #F7F1E8;
+            --text: #2B1D14;
+            --accent: #00B3A4;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Хедер */
+        header { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+        .btn { display: inline-block; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.3s; cursor: pointer; border: none; }
+        .btn-primary { background-color: var(--accent); color: var(--white); }
+        .btn-primary:hover { opacity: 0.8; }
+
+        /* Hero */
+        .hero { display: flex; align-items: center; justify-content: space-between; padding: 60px 0; gap: 40px; }
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 56px; font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+        .hero-text p { font-size: 20px; margin-bottom: 30px; opacity: 0.8; }
+        
+        .hero-img-wrapper { flex: 1; display: flex; flex-direction: column; }
+        .hero-img { width: 100%; border-radius: 24px; overflow: hidden; box-shadow: 0 20px 40px rgba(43, 29, 20, 0.1); }
+        .hero-img img { width: 100%; height: auto; display: block; object-fit: cover; }
+        
+        /* Подпись автора фото */
+        .photo-credit { font-size: 12px; text-align: right; margin-top: 8px; opacity: 0.6; }
+        .photo-credit a { color: var(--text); text-decoration: none; }
+        .photo-credit a:hover { text-decoration: underline; }
+
+        /* Преимущества */
+        .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 60px 0; border-top: 1px solid rgba(43, 29, 20, 0.1); }
+        .feature-card { background: var(--white); padding: 30px; border-radius: 20px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.03); }
+        .feature-icon { font-size: 40px; margin-bottom: 15px; }
+        .feature-card h3 { margin-bottom: 10px; font-size: 20px; }
+
+        /* Как это работает */
+        .how-it-works { padding: 60px 0; text-align: center; }
+        .how-it-works h2 { font-size: 36px; margin-bottom: 40px; }
+        .steps { display: flex; justify-content: center; gap: 40px; }
+        .step { flex: 1; max-width: 250px; }
+        .step-num { width: 50px; height: 50px; background: var(--accent); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 800; margin: 0 auto 15px; }
+
+        /* Футер */
+        footer { padding: 40px 0; text-align: center; border-top: 1px solid rgba(43, 29, 20, 0.1); opacity: 0.7; }
+
+        /* Адаптивность для телефонов */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; padding: 40px 0; text-align: center; }
+            .hero-text h1 { font-size: 40px; }
+            .hero-img-wrapper { width: 100%; }
+            .photo-credit { text-align: center; margin-top: 15px; }
+            .features { grid-template-columns: 1fr; }
+            .steps { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">PROTON COFFEE</div>
+            <a href="#contacts" class="btn btn-primary">Найти кофейню</a>
+        </header>
+
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Кофе без ожидания</h1>
+                <p>Сеть кофеен самообслуживания для тех, кто ценит свое время. Выбирай, оплачивай и забирай любимый напиток в один клик.</p>
+                <a href="#menu" class="btn btn-primary" style="font-size: 18px; padding: 16px 32px;">Смотреть меню</a>
+            </div>
+            
+            <div class="hero-img-wrapper">
+                <div class="hero-img">
+                    <!-- ВСТАВЬТЕ СЮДА ВАШУ ССЫЛКУ НА КАРТИНКУ ВМЕСТО "ВАША_ПРЯМАЯ_ССЫЛКА_НА_КАРТИНКУ.jpg" -->
+                    <img src="images/30018.jpg" alt="Кофе с собой">
+                </div>
+                <!-- Ссылка на автора из Magnific -->
+                <!-- <div class="photo-credit"> -->
+                    <!-- <a href="https://www.magnific.com/ru/free-photo/coffee-paper-cups-with-coffee-beans-dark-background-pattern-creative-background-concept-cafes_36124783.htm" target="_blank" rel="noopener">Изображение от Gray StudioPro на Magnific</a> -->
+                <!-- </div> -->
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Быстро</h3>
+                <p>Никаких очередей и лишнего общения. Терминалы работают мгновенно.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">☕</div>
+                <h3>Вкусно</h3>
+                <p>Отборное зерно и профессиональное оборудование в каждой точке.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📍</div>
+                <h3>Рядом</h3>
+                <p>Наши кофейни расположены в бизнес-центрах и на оживленных улицах.</p>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="menu">
+            <h2>Как это работает</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Выбираете</h3>
+                    <p>Капучино, Латте или Раф на сенсорном экране.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Оплачиваете</h3>
+                    <p>Картой или через приложение. Это занимает 5 секунд.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Забираете</h3>
+                    <p>Ваш идеальный кофе уже готов и ждет вас на стойке.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contacts">
+            <p>&copy; 2026 Proton Coffee. Сеть кофеен самообслуживания.</p>
+            <p style="margin-top: 10px;">Скоро здесь появятся адреса наших новых точек!</p>
+        </footer>
+    </div>
+
+</body>
+</html>
